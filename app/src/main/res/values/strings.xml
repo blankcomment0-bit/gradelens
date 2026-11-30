@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">CineGrade</string>
+    <string name="cd_camera_preview">Live color-graded camera preview</string>
+    <string name="cd_upload_photo">Upload reference photo for color grading</string>
+    <string name="cd_record_start">Start recording graded video</string>
+    <string name="cd_record_stop">Stop recording video</string>
+    <string name="cd_flip_camera">Switch front or back camera</string>
+    <string name="cd_toggle_flash">Toggle camera flash</string>
+    <string name="cd_toggle_mic">Toggle microphone audio</string>
+    <string name="cd_split_compare">Toggle before and after split comparison</string>
+    <string name="cd_clips_gallery">Open recorded videos gallery</string>
+    <string name="cd_inspect_grade">Inspect and fine-tune photo color grade</string>
+    <string name="cd_reference_thumbnail">Active reference photo thumbnail</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="cd_share_video">Share video</string>
+    <string name="cd_delete_video">Delete video</string>
+    <string name="cd_play_pause">Play or pause video</string>
+</resources>
